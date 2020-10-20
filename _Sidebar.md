@@ -17,4 +17,4 @@
     * [Core](Xamarin-Forms-WebRTC-Sample-Core)
     * [Android](Xamarin-Forms-WebRTC-Sample-Android)
     * [iOS](Xamarin-Forms-WebRTC-Sample-iOS)
-  * [Classes](Xamarin-Forms-WebRTC-Classes)
+  * [Classes description](Xamarin-Forms-WebRTC-Classes)
