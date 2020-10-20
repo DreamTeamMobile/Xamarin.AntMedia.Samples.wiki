@@ -25,7 +25,7 @@ In this wiki, we're going to cover the following topics.
 * add nuget package [DT.Xamarin.AntMedia.WebRTC.Android](https://www.nuget.org/packages/DT.Xamarin.AntMedia.WebRTC.Android/) [![NuGet Package](https://buildstats.info/nuget/DT.Xamarin.AntMedia.WebRTC.Android/)](https://www.nuget.org/packages/DT.Xamarin.AntMedia.WebRTC.Android/)
 <br>no additional steps required to init that package, all namespaces are equal to original framework
 
-* to Create and Android app then you can use 
+* to Create an Android app then you can use 
   * our [Step by Step Xamarin Tutorial](https://github.com/DreamTeamMobile/Xamarin.AntMedia.Samples/wiki/Xamarin-Android-WebRTC-Tutorial)
   * [Ant Media iOS Sample documentation](https://github.com/ant-media/Ant-Media-Server/wiki/WebRTC-Android-SDK-Documentation)
 
@@ -39,3 +39,5 @@ Simple copy of AntMedia sample app with all basic video call functions:
 * Mute audio
 * Mute video
 * Switch camera
+
+[I Want to Run Sample app!](https://github.com/DreamTeamMobile/Xamarin.AntMedia.Samples/tree/main/DT.WebRTC.Android)
