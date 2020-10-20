@@ -18,3 +18,4 @@
     * [Android](Xamarin-Forms-WebRTC-Sample-Android)
     * [iOS](Xamarin-Forms-WebRTC-Sample-iOS)
   * [Classes description](Xamarin-Forms-WebRTC-Classes)
+    * [AntWebRTCView](AntWebRTCView)
