@@ -1,16 +1,24 @@
 #### **CRITICAL thing about SDK** It Does Not Support Any Simulator build for now
 
+To start any work with Ant Media Mobile SDKs you need AntMedia Server in web, how to setup that server described in [Ant Media Documentation](https://github.com/ant-media/Ant-Media-Server/wiki)
+
+if you have server on some domain address **we recommend valid ssl certificate on domain to start work**
+
+```
+domain-name.com:5080
+```
+
 ## Creating Forms Project
  
 ### Open Visual Studio and Create a New Forms Project
 Just Click **`New > In Section Multiplatform under Xamarin Forms > Blank App`** . 
-<img alt="Create Forms Blank App" src="wiki/images/FormsTutorial/Screenshot1.png" width="800px" />
+<img alt="Create Forms Blank App" src="images/FormsTutorial/Screenshot1.png" width="800px" />
 
 Click Next button and Fill **`App Name`** as below. 
-<img alt="Fill Name" src="wiki/images/FormsTutorial/Screenshot2.png" width="800px" />
+<img alt="Fill Name" src="images/FormsTutorial/Screenshot2.png" width="800px" />
 
 Click Next and Choose if you need something in the next window, usually leave as is
-<img alt="Configure" src="wiki/images/FormsTutorial/Screenshot3.png" width="800px" />
+<img alt="Configure" src="images/FormsTutorial/Screenshot3.png" width="800px" />
 
 Click Create and finish creating the project.
 
@@ -20,10 +28,10 @@ After creating the project. Let's add necessary Nuget packages to the project. W
 
 Add nuget package [DT.Xamarin.AntMedia.WebRTC.Forms](https://www.nuget.org/packages/DT.Xamarin.AntMedia.WebRTC.Forms/) [![NuGet Package](https://buildstats.info/nuget/DT.Xamarin.AntMedia.WebRTC.Forms/)](https://www.nuget.org/packages/DT.Xamarin.AntMedia.WebRTC.Forms/) to **DT.AntMedia.Tutorial.Forms** For doing that click right button on **DT.AntMedia.Tutorial.Forms** at Solution and Choose **Manage Nuget Packages...**
 
-<img alt="add DT.Xamarin.AntMedia.WebRTC.Forms to DT.AntMedia.Tutorial.Forms" src="wiki/images/FormsTutorial/Screenshot4.png" width="800px" />
+<img alt="add DT.Xamarin.AntMedia.WebRTC.Forms to DT.AntMedia.Tutorial.Forms" src="images/FormsTutorial/Screenshot4.png" width="800px" />
 
 In Opened window at right top paste **DT.Xamarin.AntMedia.WebRTC.Forms** and click enter, you will find correct package, then check packate at the right and click **Add Package**
-<img alt="Import module in setting.gradle" src="wiki/images/FormsTutorial/Screenshot5.png" width="800px" />
+<img alt="Import module in setting.gradle" src="images/FormsTutorial/Screenshot5.png" width="800px" />
 
 Same way add also
 * to **DT.AntMedia.Tutorial.Forms.iOS**, **DT.AntMedia.Tutorial.Forms.Android** - add nuget package **[DT.Xamarin.AntMedia.WebRTC.Forms](https://www.nuget.org/packages/DT.Xamarin.AntMedia.WebRTC.Forms/)** [![NuGet Package](https://buildstats.info/nuget/DT.Xamarin.AntMedia.WebRTC.Forms/)](https://www.nuget.org/packages/DT.Xamarin.AntMedia.WebRTC.Forms/)
@@ -48,7 +56,7 @@ using DT.Xamarin.AntMedia.WebRTC.Forms.iOS;
 
 namespace DT.AntMedia.Tutorial.Forms.iOS
   ```
-<img alt="iOS configure" src="wiki/images/FormsTutorial/Screenshot6.png" width="800px" />
+<img alt="iOS configure" src="images/FormsTutorial/Screenshot6.png" width="800px" />
 
 ## Configure Android Intent for Nuget
 Open **DT.AntMedia.Tutorial.Forms.Android/MainActivity.cs** Add code to **OnCreate**
@@ -69,7 +77,7 @@ Open **DT.AntMedia.Tutorial.Forms.Android/MainActivity.cs** Add code to **OnCrea
             LoadApplication(new App());
         }
   ```
-<img alt="Android configure" src="wiki/images/FormsTutorial/Screenshot7.png" width="800px" />
+<img alt="Android configure" src="images/FormsTutorial/Screenshot7.png" width="800px" />
 
 Now we ready to Add ant:AntWebRTCView to **MainPage.xaml**
 
