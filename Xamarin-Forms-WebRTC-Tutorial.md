@@ -58,6 +58,12 @@ namespace DT.AntMedia.Tutorial.Forms.iOS
   ```
 <img alt="iOS configure" src="images/FormsTutorial/Screenshot6.png" width="800px" />
 
+## Add iOS permissions
+
+add Camera and Microphone Permissions usage description to **Info.plist**
+
+<img alt="iOS permissions" src="images/FormsTutorial/Screenshot8.png" width="800px" />
+
 ## Configure Android Intent for Nuget
 Open **DT.AntMedia.Tutorial.Forms.Android/MainActivity.cs** Add code to **OnCreate**
 ```
