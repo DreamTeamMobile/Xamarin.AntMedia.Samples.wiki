@@ -12,3 +12,4 @@ public const string SERVER_URL = "ws://" + SERVER_ADDRESS + "/WebRTCAppEE/websoc
 public const string REST_URL = "https://" + SERVER_ADDRESS + "/WebRTCAppEE/rest/v2";
 ```
 
+[Here you can find most usable links on server](https://github.com/ant-media/Ant-Media-Server/wiki/Sample-List)
