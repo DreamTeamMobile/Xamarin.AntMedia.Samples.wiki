@@ -2,7 +2,7 @@
 All information about Ant Media Server available on [Ant Media wiki here](https://github.com/ant-media/Ant-Media-Server/wiki)
 We are an independent team and we are not related to Ant Media, we just like do Xamarin bindings to different native frameworks.
 
-In this documentation we will describe Ant Media **iOS & Android RTMP SDK** and **iOS & Android WebRTC SDK** for which we made Xamarin Bindings
+In this documentation we will describe Ant Media **iOS & Android WebRTC SDK** for which we made Xamarin Bindings
 
 * WebRTC for Xamarin Android [![NuGet Package](https://buildstats.info/nuget/DT.Xamarin.AntMedia.WebRTC.Android/)](https://www.nuget.org/packages/DT.Xamarin.AntMedia.WebRTC.Android/)
 <br>this is a full binding on native Android Ant Media Free WebRTC SDK, same namespaces so you can use [Ant Media documentation](https://github.com/ant-media/Ant-Media-Server/wiki/WebRTC-Android-SDK-Documentation) for that nuget
