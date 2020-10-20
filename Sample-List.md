@@ -6,6 +6,8 @@ Default applications in Enterprise Edition are `LiveApp` and `WebRTCAppEE`.  Def
 
 You can publish video with WebRTC from the following URL.
 ````
+https://domain-name.com:5443/WebRTCAppEE
+
 https://domain-name.com:5443/LiveApp/index.html
 ````
 File is located at `/usr/local/antmedia/webapps/LiveApp/index.html`
@@ -14,6 +16,8 @@ File is located at `/usr/local/antmedia/webapps/LiveApp/index.html`
 
 WebRTC Video Playing is available **in Enterprise Edition**
 ````
+https://domain-name.com:5443/WebRTCAppEE/player.html
+
 https://domain-name.com:5443/LiveApp/player.html
 ````
 File is located at `/usr/local/antmedia/webapps/LiveApp/player.html`
