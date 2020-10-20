@@ -1,0 +1,64 @@
+### How to use nuget
+
+* to all projects, Core, iOS, Android - add nuget package [DT.Xamarin.AntMedia.WebRTC.Forms](https://www.nuget.org/packages/DT.Xamarin.AntMedia.WebRTC.Forms/) [![NuGet Package](https://buildstats.info/nuget/DT.Xamarin.AntMedia.WebRTC.Forms/)](https://www.nuget.org/packages/DT.Xamarin.AntMedia.WebRTC.Forms/)
+
+* to Android project - add nuget package [DT.Xamarin.AntMedia.WebRTC.Android](https://www.nuget.org/packages/DT.Xamarin.AntMedia.WebRTC.Android/) [![NuGet Package](https://buildstats.info/nuget/DT.Xamarin.AntMedia.WebRTC.Android/)](https://www.nuget.org/packages/DT.Xamarin.AntMedia.WebRTC.Android/)
+
+* to iOS project - add nuget package [DT.Xamarin.AntMedia.WebRTC.iOS](https://www.nuget.org/packages/DT.Xamarin.AntMedia.WebRTC.iOS/) [![NuGet Package](https://buildstats.info/nuget/DT.Xamarin.AntMedia.WebRTC.iOS/)](https://www.nuget.org/packages/DT.Xamarin.AntMedia.WebRTC.iOS/)
+
+* add `[assembly: ExportRenderer(typeof(AntWebRTCView), typeof(AntWebRTCViewRenderer))]` to [AppDelegate.cs](https://github.com/DreamTeamMobile/Xamarin.AntMedia.Samples/blob/main/DT.WebRTC.Forms.iOS/AppDelegate.cs), outside of namespaces
+  ```
+  using DT.Xamarin.AntMedia.WebRTC.Forms;
+  using DT.Xamarin.AntMedia.WebRTC.Forms.iOS;
+  using Foundation;
+  using UIKit;
+  using Xamarin.Forms;
+
+  [assembly: ExportRenderer(typeof(AntWebRTCView), typeof(AntWebRTCViewRenderer))]
+
+  namespace DT.WebRTC.Forms.iOS
+  ...
+  ```
+* add reference to framework on page or some view in Core project
+  ```xaml
+  xmlns:ant="clr-namespace:DT.Xamarin.AntMedia.WebRTC.Forms;assembly=DT.Xamarin.AntMedia.WebRTC.Forms"
+  ```
+  and use special control
+  ```
+  <ant:AntWebRTCView
+            x:Name="AntFrame"
+            Grid.Column="0"
+            Grid.ColumnSpan="3"
+            Grid.Row="1"
+            RenderingMode="ScaleAspectFit"
+            WebRTCMode="Publish"
+            Camera="Front"
+            ShowDebugLogs="True"
+            InitMode="InitOnViewRender"
+            PlayStarted="AntFrame_Refresh"
+            PlayFinished="AntFrame_Refresh"
+            PublishStarted="AntFrame_Refresh"
+            PublishFinished="AntFrame_Refresh"
+            Error="AntFrame_Error"
+            />
+  ```
+  set server address and token(token can be empty string)
+  ```
+        AntFrame.Server = InitialData.SERVER_URL;
+        AntFrame.Token = InitialData.Token;
+  ```
+  to Start or Stop stream call where you need
+  ```
+        void SomeActionButton_Clicked(System.Object sender, System.EventArgs e)
+        {
+            if (AntFrame.IsPublishing || AntFrame.IsPlaying)
+            {
+                AntFrame.Stop();
+                DelayedRestart();//if publishing that will make rendering from camera to layout as preview
+            }
+            else
+            {
+                AntFrame.Start();
+            }
+        }
+  ```
