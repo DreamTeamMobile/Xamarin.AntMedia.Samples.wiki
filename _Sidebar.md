@@ -1,7 +1,7 @@
 ## User Guide
 * [Introduction](Home)
-* [Quick Start](Quick-Start)
-  * [Server Web Samples List](Sample-List)
+* [Prerequisites](Prerequisites)
+  * [Test Web Apps on Server](Sample-List)
 * [Xamarin Android](Xamarin-Android)
   * [Tutorial](Xamarin-Android-Tutorial)
   * [Sample App](Xamarin-Android-Sample)
