@@ -8,14 +8,14 @@ In this wiki, we're going to cover the following topics.
   * How to Publish
   * How to Play
   * How to use DataChannel
-* [Run the Sample WebRTC iOS app](https://github.com/DreamTeamMobile/Xamarin.AntMedia.Samples/tree/main/DT.WebRTC.Android)
+* [Run the Sample WebRTC iOS app](https://github.com/DreamTeamMobile/Xamarin.AntMedia.Samples/tree/main/DT.WebRTC.Droid)
   * Publish Stream from your iPhone
   * Play Stream on your iPhone
   * P2P Communication with your iPhone
 
 ### Main Sources
 
-* [Sample app](https://github.com/DreamTeamMobile/Xamarin.AntMedia.Samples)
+* [Sample app](https://github.com/DreamTeamMobile/Xamarin.AntMedia.Samples/tree/main/DT.WebRTC.Droid)
 
 * nuget package [DT.Xamarin.AntMedia.WebRTC.Android](https://www.nuget.org/packages/DT.Xamarin.AntMedia.WebRTC.Android/) [![NuGet Package](https://buildstats.info/nuget/DT.Xamarin.AntMedia.WebRTC.Android/)](https://www.nuget.org/packages/DT.Xamarin.AntMedia.WebRTC.Android/)
 
@@ -29,7 +29,7 @@ In this wiki, we're going to cover the following topics.
   * our [Step by Step Xamarin Tutorial](https://github.com/DreamTeamMobile/Xamarin.AntMedia.Samples/wiki/Xamarin-Android-WebRTC-Tutorial)
   * [Ant Media iOS Sample documentation](https://github.com/ant-media/Ant-Media-Server/wiki/WebRTC-Android-SDK-Documentation)
 
-### What in [Sample app](https://github.com/DreamTeamMobile/Xamarin.AntMedia.Samples/tree/main/DT.WebRTC.Android)
+### What in [Sample app](https://github.com/DreamTeamMobile/Xamarin.AntMedia.Samples/tree/main/DT.WebRTC.Droid)
 
 Simple copy of AntMedia sample app with all basic video call functions:
 
@@ -40,4 +40,4 @@ Simple copy of AntMedia sample app with all basic video call functions:
 * Mute video
 * Switch camera
 
-[I Want to Run Sample app!](https://github.com/DreamTeamMobile/Xamarin.AntMedia.Samples/tree/main/DT.WebRTC.Android)
+[I Want to Run Sample app!](https://github.com/DreamTeamMobile/Xamarin.AntMedia.Samples/tree/main/DT.WebRTC.Droid)
