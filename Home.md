@@ -5,13 +5,13 @@ We are an independent team and we are not related to Ant Media, we just like do 
 In this documentation we will describe Ant Media **iOS & Android RTMP SDK** and **iOS & Android WebRTC SDK** for which we made Xamarin Bindings
 
 Main Things
-* Xamarin Android WebRTC
+* Xamarin Android WebRTC [![NuGet Badge](https://buildstats.info/nuget/DT.Xamarin.AntMedia.WebRTC.Android/)](https://www.nuget.org/packages/DT.Xamarin.AntMedia.WebRTC.Android/)
   * Tutorial
   * Wiki
-* Xamarin iOS WebRTC
+* Xamarin iOS WebRTC [![NuGet Badge](https://buildstats.info/nuget/DT.Xamarin.AntMedia.WebRTC.iOS/)](https://www.nuget.org/packages/DT.Xamarin.AntMedia.WebRTC.iOS/)
   * Tutorial
   * Wiki
-* Xamarin Forms (iOS & Android) WebRTC
+* Xamarin Forms (iOS & Android) WebRTC [![NuGet Badge](https://buildstats.info/nuget/DT.Xamarin.AntMedia.WebRTC.Forms/)](https://www.nuget.org/packages/DT.Xamarin.AntMedia.WebRTC.Forms/)
 * * Tutorial
 * * Wiki
 
