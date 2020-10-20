@@ -39,13 +39,14 @@ Describes how view interact on rendering to screen
 
 * InitOnViewRender,
 
-  view adding to layout and call [Name.Init();](AntWebRTCView#Init) self
-  when you want to start stream playing or publishing - call [Name.Start();](AntWebRTCView#Start);
   no need to call [Name.Init();](AntWebRTCView#Init)
+  view adding to layout and self-call [Name.Init();](AntWebRTCView#Init)
+  when you want to start stream playing or publishing - call [Name.Start();](AntWebRTCView#Start)
+  
 
 * InitAndStartOnViewRender
   
-  view adding to layout and call [Name.Init();](AntWebRTCView#Init) and [Name.Start();](AntWebRTCView#Start) self
+  view adding to layout and self-call [Name.Init();](AntWebRTCView#Init) and [Name.Start();](AntWebRTCView#Start
 
 ### IsPlaying Bindable Property
 
