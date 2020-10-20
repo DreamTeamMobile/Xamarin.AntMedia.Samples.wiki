@@ -1,5 +1,3 @@
-# Xamarin Android AntMedia WebRTC 
-
 WebRTC Native Android SDK lets developers build their own native WebRTC applications that with just some clicks. WebRTC Android SDK has built-in functions such as publishing to Ant Media Server for one-to-many streaming, playing a stream in Ant Media Server and lastly P2P communication by using Ant Media Server as a signaling server. Anyway, no need to say too many things let's make our hands dirty.
 
 * [Sample app](https://github.com/DreamTeamMobile/Xamarin.AntMedia.Samples)
