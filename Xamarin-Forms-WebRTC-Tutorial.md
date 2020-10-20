@@ -1,4 +1,4 @@
-#### **CRITICAL thing about SDK** It Does Not Support Any Simulator build for now
+#### **CRITICAL thing about SDK** It Does Not Support Any Simulator build for now, also .Forms library should build for .netstandard2.1
 
 To start any work with Ant Media Mobile SDKs you need AntMedia Server in web, how to setup that server described in [Ant Media Documentation](https://github.com/ant-media/Ant-Media-Server/wiki)
 
