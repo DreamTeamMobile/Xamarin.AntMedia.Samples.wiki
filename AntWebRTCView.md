@@ -46,7 +46,7 @@ Describes how view interact on rendering to screen
 
 * InitAndStartOnViewRender
   
-  view adding to layout and self-call [Name.Init();](AntWebRTCView#Init) and [Name.Start();](AntWebRTCView#Start
+  view adding to layout and self-call [Name.Init();](AntWebRTCView#Init) and [Name.Start();](AntWebRTCView#Start)
 
 ### IsPlaying Bindable Property
 
