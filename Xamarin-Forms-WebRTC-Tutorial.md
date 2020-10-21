@@ -175,4 +175,44 @@ To publish from web - go to the `http://SERVER_URL:5080/WebRTCAppEE/`, write str
 
 <img alt="iOS" src="images/FormsTutorial/Screenshot10.png"   height="800px" /><img alt="Permissions" src="images/FormsTutorial/Screenshot9.png"   height="800px" /> 
 
+for more control on view, change **InitMode** property
+  ```
+  <ant:AntWebRTCView
+            x:Name="AntFrame"
+            Grid.Column="0"
+            Grid.ColumnSpan="3"
+            Grid.Row="1"
+            RenderingMode="ScaleAspectFit"
+            WebRTCMode="Publish"
+            Camera="Front"
+            ShowDebugLogs="True"
+            InitMode="InitOnViewRender"
+            PlayStarted="AntFrame_Refresh"
+            PlayFinished="AntFrame_Refresh"
+            PublishStarted="AntFrame_Refresh"
+            PublishFinished="AntFrame_Refresh"
+            Error="AntFrame_Error"
+            />
+  ```
+  set server address and token(token can be empty string)
+  ```
+        AntFrame.Server = InitialData.SERVER_URL;
+        AntFrame.Token = InitialData.Token;
+  ```
+  to Start or Stop stream call where you need
+  ```
+        void SomeActionButton_Clicked(System.Object sender, System.EventArgs e)
+        {
+            if (AntFrame.IsPublishing || AntFrame.IsPlaying)
+            {
+                AntFrame.Stop();
+                DelayedRestart();//if publishing that will make rendering from camera to layout as preview
+            }
+            else
+            {
+                AntFrame.Start();
+            }
+        }
+  ```
+
 then you can add Mute buttons, Switch camera, Play/Stop and so on, reference to such usage you can find in [Forms Sample app](https://github.com/DreamTeamMobile/Xamarin.AntMedia.Samples/tree/main/DT.WebRTC.Forms)
