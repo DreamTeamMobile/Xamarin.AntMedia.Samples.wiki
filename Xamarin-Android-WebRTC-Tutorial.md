@@ -54,6 +54,9 @@ Modify Properties/AndroidManifest.xml
     <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
 </manifest>
 ```
+
+### Next chapters will be updated later, just leaving java tutorial code, will be replaced with c# asap, completed tutorial source code available here [DT.WebRTC.Droid](https://github.com/DreamTeamMobile/Xamarin.AntMedia.Samples/tree/main/DT.WebRTC.Droid)
+
 ### Implement MainActivity `onCreate` function
 Open the MainActivity and implement it as below. You should change `SERVER_URL` according to your Ant Media Server address. Secondly, the third parameter in the last line of the code below is `IWebRTCClient.MODE_PUBLISH` that publishes the stream to the server. You can use `IWebRTCClient.MODE_PLAY` for playing stream and `IWebRTCClient.MODE_JOIN` for P2P communication. If token control is enabled, you should define `tokenId` parameter.
 
