@@ -107,13 +107,13 @@ Modify Properties/AndroidManifest.xml
 </manifest>
 ```
 
-Now we ready to Add ant:AntWebRTCView to **MainPage.xaml**
+Now we ready to Add ant:AntWebRTCView to **MainPage.xaml** here the code to 
 
 * add reference to framework on page **MainPage.xaml**
   ```xaml
   xmlns:ant="clr-namespace:DT.Xamarin.AntMedia.WebRTC.Forms;assembly=DT.Xamarin.AntMedia.WebRTC.Forms"
   ```
-  and use special control ant:AntWebRTCView
+  and use special control ant:AntWebRTCView, we Adding 2 - for Playing and for Publishing, typical One to One call app, if you need more - add more **AntWebRTCView** to your layout **WebRTCMode** is configuring what view will do, publish or play stream
   ```
   <?xml version="1.0" encoding="utf-8"?>
   <ContentPage
@@ -122,11 +122,29 @@ Now we ready to Add ant:AntWebRTCView to **MainPage.xaml**
     xmlns:ant="clr-namespace:DT.Xamarin.AntMedia.WebRTC.Forms;assembly=DT.Xamarin.AntMedia.WebRTC.Forms"
     x:Class="DT.AntMedia.Tutorial.Forms.MainPage">
     <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
         <ant:AntWebRTCView
-            x:Name="AntFrame"
+            x:Name="AntFrame1"
+            Grid.Row="0"
+            Server="ws://drmtm.us:5080/WebRTCAppEE/websocket"
             RenderingMode="ScaleAspectFit"
             WebRTCMode="Publish"
             Camera="Front"
+            StreamID="stream1"
+            ShowDebugLogs="True"
+            InitMode="InitAndStartOnViewRender"
+            />
+
+        <ant:AntWebRTCView
+            x:Name="AntFrame2"
+            Grid.Row="1"
+            Server="ws://drmtm.us:5080/WebRTCAppEE/websocket"
+            RenderingMode="ScaleAspectFit"
+            WebRTCMode="Play"
+            StreamID="stream2"
             ShowDebugLogs="True"
             InitMode="InitAndStartOnViewRender"
             />
@@ -134,16 +152,10 @@ Now we ready to Add ant:AntWebRTCView to **MainPage.xaml**
   </ContentPage>
   ```
 
-all variants of usages for this view you can find in [Documentation](https://github.com/DreamTeamMobile/Xamarin.AntMedia.Samples/wiki/AntWebRTCView)
+#### you need to set Server="ws://drmtm.us:5080/WebRTCAppEE/websocket" with your server address
 
-set server address and token(token can be empty string)
-  ```
-        public MainPage()
-        {
-            InitializeComponent();
-            AntFrame.Server = ws://domain-name.com:5080/WebRTCAppEE/websocket
-        }
-  ```
+all variants of usages for AntWebRTCView you can find in [Documentation](https://github.com/DreamTeamMobile/Xamarin.AntMedia.Samples/wiki/AntWebRTCView)
+
 
 ### Build and Start the App
 App directly publishes stream to the server before that we need to let the app has the permissions for that. Make sure that you let the app has permissions as shown below.
@@ -152,4 +164,4 @@ App directly publishes stream to the server before that we need to let the app h
 
 Then restart the app and it should open the camera and start streaming. You should see stream id on the screen as below. You can go to the `http://SERVER_URL:5080/WebRTCAppEE/player.html`, write stream id to the text box and click Play button.
 
-<img alt="Publish with WebRTC" src="https://antmedia.io/wp-content/uploads/2018/07/publishing_webrtc.png" height="800px" /> 
+<img alt="iOS" src="images/FormsTutorial/Screenshot10.png"   height="800px" /><img alt="Permissions" src="images/FormsTutorial/Screenshot9.png"   height="800px" /> 
