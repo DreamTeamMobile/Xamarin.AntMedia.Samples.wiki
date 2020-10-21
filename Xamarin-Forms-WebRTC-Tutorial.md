@@ -169,3 +169,5 @@ To publish from web - go to the `http://SERVER_URL:5080/WebRTCAppEE/`, write str
 
 
 <img alt="iOS" src="images/FormsTutorial/Screenshot10.png"   height="800px" /><img alt="Permissions" src="images/FormsTutorial/Screenshot9.png"   height="800px" /> 
+
+then you can add Mute buttons, Switch camera, Play/Stop and so on, reference to such usage you can find in [Forms Sample app](https://github.com/DreamTeamMobile/Xamarin.AntMedia.Samples/tree/main/DT.WebRTC.Forms)
