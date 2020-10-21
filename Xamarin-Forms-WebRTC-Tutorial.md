@@ -59,7 +59,12 @@ namespace DT.AntMedia.Tutorial.Forms.iOS
 <img alt="iOS configure" src="images/FormsTutorial/Screenshot6.png" width="800px" />
 
 ## Add iOS permissions
-
+```
+	<key>NSCameraUsageDescription</key>
+	<string>Camera access is required for video chat</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Microphone access is required for video chat</string>
+```
 add Camera and Microphone Permissions usage description to **Info.plist**
 
 <img alt="iOS permissions" src="images/FormsTutorial/Screenshot8.png" width="800px" />
