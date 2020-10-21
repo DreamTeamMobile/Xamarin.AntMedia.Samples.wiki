@@ -1,5 +1,5 @@
-#### **CRITICAL thing about SDK** It Does Not Support Any Simulator build for now, also .Forms library should build for .netstandard2.1
-will be added netstandard2.0 and simulators support in the nearest week
+#### **CRITICAL thing about SDK** It Does Not Support Any Simulator build for now
+will working on simulator build
 
 # [Ant Media](https://antmedia.io/) Server Mobile SDK Xamarin Bindings
 All information about Ant Media Server available on [Ant Media wiki here](https://github.com/ant-media/Ant-Media-Server/wiki)
