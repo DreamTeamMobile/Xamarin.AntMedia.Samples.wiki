@@ -162,6 +162,10 @@ App directly publishes stream to the server before that we need to let the app h
 
 <img alt="Permissions" src="https://antmedia.io/wp-content/uploads/2018/07/Screenshot_2018-07-27-08-56-45.png"   height="800px" /> 
 
-Then restart the app and it should open the camera and start streaming. You should see stream id on the screen as below. You can go to the `http://SERVER_URL:5080/WebRTCAppEE/player.html`, write stream id to the text box and click Play button.
+Then restart the app and it should open the camera and start streaming. You should see stream id on the screen as below. 
+
+You can go to the `http://SERVER_URL:5080/WebRTCAppEE/player.html`, write stream id to the text box and click Play button.
+To publish from web - go to the `http://SERVER_URL:5080/WebRTCAppEE/`, write stream id to the text box and click Start Publishing button.
+
 
 <img alt="iOS" src="images/FormsTutorial/Screenshot10.png"   height="800px" /><img alt="Permissions" src="images/FormsTutorial/Screenshot9.png"   height="800px" /> 
