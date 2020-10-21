@@ -12,13 +12,13 @@ domain-name.com:5080
  
 ### Open Visual Studio and Create a New Android Project
 Just Click **`New > In Section App under Android > Blank Android App`** . 
-<img alt="Create Forms Blank App" src="images/FormsTutorial/Screenshot1.png" width="800px" />
+<img alt="Create Android Blank App" src="images/AndroidTutorial/Screenshot1.png" width="800px" />
 
 Click Next button and Fill **`App Name`** as below. 
-<img alt="Fill Name" src="images/FormsTutorial/Screenshot2.png" width="800px" />
+<img alt="Fill Name" src="images/AndroidTutorial/Screenshot2.png" width="800px" />
 
 Click Next and Choose if you need something in the next window, usually leave as is
-<img alt="Configure" src="images/FormsTutorial/Screenshot3.png" width="800px" />
+<img alt="Configure" src="images/AndroidTutorial/Screenshot3.png" width="800px" />
 
 Click Create and finish creating the project.
 
@@ -28,10 +28,10 @@ After creating the project. Let's add necessary Nuget package to the project.
 
 Add nuget package [DT.Xamarin.AntMedia.WebRTC.Android](https://www.nuget.org/packages/DT.Xamarin.AntMedia.WebRTC.Android/) [![NuGet Package](https://buildstats.info/nuget/DT.Xamarin.AntMedia.WebRTC.Android/)](https://www.nuget.org/packages/DT.Xamarin.AntMedia.WebRTC.Android/) to **DT.AntMedia.WebRTC.Android** For doing that click right button on **DT.AntMedia.WebRTC.Android** at Solution and Choose **Manage Nuget Packages...**
 
-<img alt="add DT.Xamarin.AntMedia.WebRTC.Android to DT.AntMedia.WebRTC.Android" src="images/FormsTutorial/Screenshot4.png" width="800px" />
+<img alt="add DT.Xamarin.AntMedia.WebRTC.Android to DT.AntMedia.WebRTC.Android" src="images/AndroidTutorial/Screenshot4.png" width="800px" />
 
-In Opened window at right top paste **DT.Xamarin.AntMedia.WebRTC.Android** and click enter, you will find correct package, then check packate at the right and click **Add Package**
-<img alt="add DT.Xamarin.AntMedia.WebRTC.Android to DT.AntMedia.WebRTC.Android" src="images/FormsTutorial/Screenshot5.png" width="800px" />
+In Opened window at right top paste **DT.Xamarin.AntMedia.WebRTC.Android** and click enter, you will find correct package, then check package at the right and click **Add Package**
+<img alt="add DT.Xamarin.AntMedia.WebRTC.Android to DT.AntMedia.WebRTC.Android" src="images/AndroidTutorial/Screenshot5.png" width="800px" />
 
 Modify Properties/AndroidManifest.xml
 ```
