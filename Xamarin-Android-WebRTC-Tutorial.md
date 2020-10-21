@@ -247,4 +247,5 @@ Then restart the app and it should open the camera and start streaming. You shou
 
 <img alt="Publish with WebRTC" src="https://antmedia.io/wp-content/uploads/2018/07/publishing_webrtc.png" height="800px" /> 
 
-then you can add Mute buttons, Switch camera, Play/Stop and so on, reference to such usage you can find in [Android Sample app](https://github.com/DreamTeamMobile/Xamarin.AntMedia.Samples/tree/main/DT.WebRTC.Android)
+
+**[Android Sample app](https://github.com/DreamTeamMobile/Xamarin.AntMedia.Samples/tree/main/DT.WebRTC.Android) here you can find source code of that tutorial where you can find how to add Mute buttons, Switch camera, Play/Stop and so on**
