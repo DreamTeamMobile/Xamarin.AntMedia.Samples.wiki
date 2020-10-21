@@ -1,5 +1,5 @@
 #### **CRITICAL thing about SDK** It Does Not Support Any Simulator build for now
-will working on simulator build
+we working on simulator build
 
 # [Ant Media](https://antmedia.io/) Server Mobile SDK Xamarin Bindings
 All information about Ant Media Server available on [Ant Media wiki here](https://github.com/ant-media/Ant-Media-Server/wiki)
