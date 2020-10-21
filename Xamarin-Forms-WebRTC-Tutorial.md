@@ -167,7 +167,7 @@ all variants of usages for AntWebRTCView you can find in [Documentation](https:/
 ### Build and Start the App
 App directly publishes stream to the server before that we need to let the app has the permissions for that. Make sure that you let the app has permissions as shown below.
 
-<img alt="Permissions" src="https://antmedia.io/wp-content/uploads/2018/07/Screenshot_2018-07-27-08-56-45.png"   height="800px" /> 
+<img alt="Permissions" src="images/FormsTutorial/Screenshot11.png"   height="800px" /> <img alt="Permissions" src="images/FormsTutorial/Screenshot12.png"   height="800px" /> 
 
 Then restart the app and it should open the camera and start streaming. You should see stream id on the screen as below. 
 
