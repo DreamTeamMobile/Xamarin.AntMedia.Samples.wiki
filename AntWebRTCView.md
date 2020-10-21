@@ -32,22 +32,22 @@ Describes how view interact on rendering to screen
 
 * Manually
 
-  view only adding to layout, you will need to call all technical methods manually from code,
-  after view added to screen you need to call [Name.Init();](AntWebRTCView#Init) if you want to make preview on publishing (nothing if view for playing)
-  when you want to start stream playing or publishing - call [Name.Start();](AntWebRTCView#Start)
+  * view only adding to layout, you will need to call all technical methods manually from code,
+  * after view added to screen you need to call [Name.Init();](AntWebRTCView#Init) if you want to make preview on publishing (nothing if view for playing)
+  * when you want to start stream playing or publishing - call [Name.Start();](AntWebRTCView#Start)
 
 
 * InitOnViewRender,
 
-  no need to call [Name.Init();](AntWebRTCView#Init), use that if you want preview from camera on UI and start call button
-  view adding to layout and self-call [Name.Init();](AntWebRTCView#Init), so show preview from camera on rendering if view is for publishing
-  when you want to start stream playing or publishing - call [Name.Start();](AntWebRTCView#Start)
+  * no need to call [Name.Init();](AntWebRTCView#Init), use that if you want preview from camera on UI and start call button
+  * view adding to layout and self-call [Name.Init();](AntWebRTCView#Init), so show preview from camera on rendering if view is for publishing
+  * when you want to start stream playing or publishing - call [Name.Start();](AntWebRTCView#Start)
   
 
 * InitAndStartOnViewRender
   
-  view adding to layout and self-call [Name.Init();](AntWebRTCView#Init) and [Name.Start();](AntWebRTCView#Start)
-  as soon as view rendering - app connecting and start play/publish
+  * view adding to layout and self-call [Name.Init();](AntWebRTCView#Init) and [Name.Start();](AntWebRTCView#Start)
+  * as soon as view rendering - app connecting and start play/publish
 
 ### IsPlaying Bindable Property
 
