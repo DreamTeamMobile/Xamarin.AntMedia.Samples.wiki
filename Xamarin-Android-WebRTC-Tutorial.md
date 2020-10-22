@@ -28,7 +28,7 @@ Click Create and finish creating the project.
 
 After creating the project. Let's add necessary Nuget package to the project. 
 
-Add nuget package [DT.Xamarin.AntMedia.WebRTC.Android](https://www.nuget.org/packages/DT.Xamarin.AntMedia.WebRTC.Android/) [![NuGet Package](https://buildstats.info/nuget/DT.Xamarin.AntMedia.WebRTC.Android/)](https://www.nuget.org/packages/DT.Xamarin.AntMedia.WebRTC.Android/) to **DT.AntMedia.WebRTC.Android** For doing that click right button on **DT.AntMedia.WebRTC.Android** at Solution and Choose **Manage Nuget Packages...**
+Add nuget package [DT.Xamarin.AntMedia.WebRTC.Android](https://www.nuget.org/packages/DT.Xamarin.AntMedia.WebRTC.Android/) [![NuGet Package](https://buildstats.info/nuget/DT.Xamarin.AntMedia.WebRTC.Android)](https://www.nuget.org/packages/DT.Xamarin.AntMedia.WebRTC.Android/) to **DT.AntMedia.WebRTC.Android** For doing that click right button on **DT.AntMedia.WebRTC.Android** at Solution and Choose **Manage Nuget Packages...**
 
 <img alt="add DT.Xamarin.AntMedia.WebRTC.Android to DT.AntMedia.WebRTC.Android" src="images/AndroidTutorial/Screenshot4.png" width="800px" />
 
