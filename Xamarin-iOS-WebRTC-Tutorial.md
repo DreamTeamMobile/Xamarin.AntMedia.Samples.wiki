@@ -28,7 +28,7 @@ Click Create and finish creating the project.
 
 After creating the project. Let's add necessary Nuget package to the project. 
 
-Add nuget package [DT.Xamarin.AntMedia.WebRTC.iOS](https://www.nuget.org/packages/DT.Xamarin.AntMedia.WebRTC.iOS/) [![NuGet Package](https://buildstats.info/nuget/DT.Xamarin.AntMedia.WebRTC.iOS/)](https://www.nuget.org/packages/DT.Xamarin.AntMedia.WebRTC.iOS/) to **DT.AntMedia.WebRTC.iOS** For doing that click right button on **DT.AntMedia.WebRTC.iOS** at Solution and Choose **Manage Nuget Packages...**
+Add nuget package [DT.Xamarin.AntMedia.WebRTC.iOS](https://www.nuget.org/packages/DT.Xamarin.AntMedia.WebRTC.iOS/) [![NuGet Package](https://buildstats.info/nuget/DT.Xamarin.AntMedia.WebRTC.iOS)](https://www.nuget.org/packages/DT.Xamarin.AntMedia.WebRTC.iOS/) to **DT.AntMedia.WebRTC.iOS** For doing that click right button on **DT.AntMedia.WebRTC.iOS** at Solution and Choose **Manage Nuget Packages...**
 
 <img alt="add DT.Xamarin.AntMedia.WebRTC.iOS to DT.AntMedia.WebRTC.iOS" src="images/iOSTutorial/Screenshot4.png" width="800px" />
 
