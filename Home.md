@@ -30,6 +30,8 @@ Main Things
   * [Sample App](https://github.com/DreamTeamMobile/Xamarin.AntMedia.Samples/tree/main/DT.WebRTC.Forms)
   * [Classes description](Xamarin-Forms-WebRTC-Classes)
     * [AntWebRTCView](AntWebRTCView)
+    * [AntManager](AntManager)
+  * [Modes for control](Modes)
 
 ## What is [Ant Media Server](https://github.com/ant-media/Ant-Media-Server/wiki)
 Ant Media Server is a software that can stream live and VoD streams. It supports scalable, ultra low latency (0.5 seconds) adaptive streaming and records live videos in several formats like HLS, MP4, etc.
