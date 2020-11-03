@@ -13,3 +13,5 @@
   * [Sample App](https://github.com/DreamTeamMobile/Xamarin.AntMedia.Samples/tree/main/DT.WebRTC.Forms)
   * [Classes description](Xamarin-Forms-WebRTC-Classes)
     * [AntWebRTCView](AntWebRTCView)
+    * [AntManager](AntManager)
+  * [Modes for control](Modes)
