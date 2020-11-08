@@ -45,8 +45,36 @@ get current WebRTC mode of connection with streamId
 ### AntWebRTCView GetView(string streamId, AntP2PViewMode mode = AntP2PViewMode.Fullscreen);
 get current P2P mode only view, works only in P2P WebRTC mode
 
-### void Android_ConfigureAsSharing(string streamId);
-makes sharing instead of camera on Publish mode, only on Android
+### void Android_ConfigureAsSharing(string streamId, int permissionId);
+### void Android_SharingStart(string streamId, int requestCode, int resultCode, object dataIntent);
+makes sharing instead of camera on Publish mode, only on Android.
+
+use in pair, ConfigureAsSharing then SharingStart
+permissionId - MediaProjection intent code,
+
+also you need to run projection manager
+    private void startScreenCapture() {
+        MediaProjectionManager mediaProjectionManager =
+                (MediaProjectionManager) getApplication().getSystemService(
+                        Context.MEDIA_PROJECTION_SERVICE);
+        startActivityForResult(
+                mediaProjectionManager.createScreenCaptureIntent(), permissionId);
+    }
+
+    public override void onActivityResult(int requestCode, int resultCode, Intent data)
+    {
+        if (requestCode != permissionId)
+            return;
+
+        IAntManager.Android_SharingStart("stream1", requestCode, resultCode, data);
+
+    }
+
+
+## Events, Global
+###event EventHandler<DataEventArgs> OnMessage;
+for any platform - on receiving message
+
 
 # Events, native
 from AntManager you can receive all native events from Android and iOS, all parameters equals to native one
