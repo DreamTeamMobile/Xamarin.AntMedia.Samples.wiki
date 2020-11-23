@@ -61,7 +61,8 @@ changing when Publishing Start or Stop
 
 enable debug logs
 
-### EnableDataChannel, not supported yet
+### EnableDataChannel
+enble or disable data-channel for connection
 
 ### RenderingMode only iOS for now
 
