@@ -47,7 +47,6 @@ add `AntManagerIos.Init();` to [AppDelegate.cs](https://github.com/DreamTeamMobi
             return base.FinishedLaunching(app, options);
         }
   ```
-<img alt="iOS configure" src="images/FormsTutorial/Screenshot6.png" width="800px" />
 
 ## Add iOS permissions
 ```
@@ -79,7 +78,6 @@ Open **DT.AntMedia.Tutorial.Forms.Android/MainActivity.cs** Add code to **OnCrea
             LoadApplication(new App());
         }
   ```
-<img alt="Android configure" src="images/FormsTutorial/Screenshot7.png" width="800px" />
 
 Modify Properties/AndroidManifest.xml
 ```
