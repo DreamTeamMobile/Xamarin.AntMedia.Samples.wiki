@@ -36,20 +36,16 @@ In Opened window at right top paste **DT.Xamarin.AntMedia.WebRTC.Forms** and cli
 <img alt="Import module in setting.gradle" src="images/FormsTutorial/Screenshot5.png" width="800px" />
 
 ## Configure iOS Renderer for Nuget
-Open **DT.AntMedia.Tutorial.Forms.iOS/AppDelegate.cs** Add code before **namespace**
-```
-using UIKit;
-using Xamarin.Forms;
 
-//Begin inserted
-using Xamarin.Forms;
-using DT.Xamarin.AntMedia.WebRTC.Forms;
-using DT.Xamarin.AntMedia.WebRTC.Forms.iOS;
-
-[assembly: ExportRenderer(typeof(AntWebRTCView), typeof(AntWebRTCViewRenderer))]
-//End Inserted
-
-namespace DT.AntMedia.Tutorial.Forms.iOS
+add `AntManagerIos.Init();` to [AppDelegate.cs](https://github.com/DreamTeamMobile/Xamarin.AntMedia.Samples/blob/main/DT.WebRTC.Forms.iOS/AppDelegate.cs)
+  ```
+	public override bool FinishedLaunching(UIApplication app, NSDictionary options)
+        {
+            AntManagerIos.Init();
+            global::Xamarin.Forms.Forms.Init();
+            LoadApplication(new App());
+            return base.FinishedLaunching(app, options);
+        }
   ```
 <img alt="iOS configure" src="images/FormsTutorial/Screenshot6.png" width="800px" />
 
@@ -75,7 +71,7 @@ Open **DT.AntMedia.Tutorial.Forms.Android/MainActivity.cs** Add code to **OnCrea
             base.OnCreate(savedInstanceState);
 
             //Begin Inserted
-            DT.Xamarin.AntMedia.WebRTC.Forms.Android.AntAndroidService.CurrentIntent = Intent;
+            AntManagerDroid.Init(Intent);
             //End Inserted
 
             global::Xamarin.Essentials.Platform.Init(this, savedInstanceState);
