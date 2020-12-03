@@ -32,15 +32,8 @@ Add nuget package [DT.Xamarin.AntMedia.WebRTC.Forms](https://www.nuget.org/packa
 
 <img alt="add DT.Xamarin.AntMedia.WebRTC.Forms to DT.AntMedia.Tutorial.Forms" src="images/FormsTutorial/Screenshot4.png" width="800px" />
 
-In Opened window at right top paste **DT.Xamarin.AntMedia.WebRTC.Forms** and click enter, you will find correct package, then check packate at the right and click **Add Package**
+In Opened window at right top paste **DT.Xamarin.AntMedia.WebRTC.Forms** and click enter, you will find correct package, then check package at the right and click **Add Package**
 <img alt="Import module in setting.gradle" src="images/FormsTutorial/Screenshot5.png" width="800px" />
-
-Same way add also
-* to **DT.AntMedia.Tutorial.Forms.iOS**, **DT.AntMedia.Tutorial.Forms.Android** - add nuget package **[DT.Xamarin.AntMedia.WebRTC.Forms](https://www.nuget.org/packages/DT.Xamarin.AntMedia.WebRTC.Forms/)** [![NuGet Package](https://buildstats.info/nuget/DT.Xamarin.AntMedia.WebRTC.Forms)](https://www.nuget.org/packages/DT.Xamarin.AntMedia.WebRTC.Forms/)
-
-* to **DT.AntMedia.Tutorial.Forms.Android** project - add nuget package **[DT.Xamarin.AntMedia.WebRTC.Android](https://www.nuget.org/packages/DT.Xamarin.AntMedia.WebRTC.Android/)** [![NuGet Package](https://buildstats.info/nuget/DT.Xamarin.AntMedia.WebRTC.Android)](https://www.nuget.org/packages/DT.Xamarin.AntMedia.WebRTC.Android/)
-
-* to **DT.AntMedia.Tutorial.Forms.iOS** project - add nuget package **[DT.Xamarin.AntMedia.WebRTC.iOS](https://www.nuget.org/packages/DT.Xamarin.AntMedia.WebRTC.iOS/)** [![NuGet Package](https://buildstats.info/nuget/DT.Xamarin.AntMedia.WebRTC.iOS)](https://www.nuget.org/packages/DT.Xamarin.AntMedia.WebRTC.iOS/)
 
 ## Configure iOS Renderer for Nuget
 Open **DT.AntMedia.Tutorial.Forms.iOS/AppDelegate.cs** Add code before **namespace**
