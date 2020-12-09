@@ -4,11 +4,11 @@ WebRTC Native Android SDK and it's nuget package with bindings to Xamarin a free
 
 In this wiki, we're going to cover the following topics.
 
-* [Develop a WebRTC iOS app](https://github.com/DreamTeamMobile/Xamarin.AntMedia.Samples/wiki/Xamarin-Android-WebRTC-Tutorial)
+* [Develop a WebRTC Android app](https://github.com/DreamTeamMobile/Xamarin.AntMedia.Samples/wiki/Xamarin-Android-WebRTC-Tutorial)
   * How to Publish
   * How to Play
   * How to use DataChannel
-* [Run the Sample WebRTC iOS app](https://github.com/DreamTeamMobile/Xamarin.AntMedia.Samples/tree/main/DT.WebRTC.Droid)
+* [Run the Sample WebRTC Android app](https://github.com/DreamTeamMobile/Xamarin.AntMedia.Samples/tree/main/DT.WebRTC.Droid)
   * Publish Stream from your iPhone
   * Play Stream on your iPhone
   * P2P Communication with your iPhone
@@ -27,7 +27,7 @@ In this wiki, we're going to cover the following topics.
 
 * to Create an Android app then you can use 
   * our [Step by Step Xamarin Tutorial](https://github.com/DreamTeamMobile/Xamarin.AntMedia.Samples/wiki/Xamarin-Android-WebRTC-Tutorial)
-  * [Ant Media iOS Sample documentation](https://github.com/ant-media/Ant-Media-Server/wiki/WebRTC-Android-SDK-Documentation)
+  * [Ant Media Android Sample documentation](https://github.com/ant-media/Ant-Media-Server/wiki/WebRTC-Android-SDK-Documentation)
 
 ### What in [Sample app](https://github.com/DreamTeamMobile/Xamarin.AntMedia.Samples/tree/main/DT.WebRTC.Droid)
 
