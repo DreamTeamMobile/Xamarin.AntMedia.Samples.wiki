@@ -84,6 +84,9 @@ Enterprise Edition can be purchased [on antmedia.io](https://antmedia.io)
 ## License
 The MIT License (MIT).
 
+## Original AntMedia Native WebRTC SDK
+[here](https://antmedia.io/free-webrtc-android-ios-sdk/)
+
 ## Contact
 contact@dreamteam-mobile.com
 
